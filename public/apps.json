@@ -40,6 +40,25 @@
       "repoUrl": "https://github.com/Felix24688/datumsrechner"
     },
     {
+      "id": "url-shortener",
+      "name": "WOrLdBEReiser URL Shortener",
+      "subtitle": "Kurzlinks & QR-Codes",
+      "type": "pwa",
+      "platformLabel": "Web-App · PWA",
+      "category": "Werkzeug",
+      "description": "Erstellt in Sekunden eigene Kurzlinks unter url.worldbereiser.de mit Wunsch-Slug, optionalem Ablaufdatum, Live-Klick-Zähler, Ziel-Check (+-Vorschau) und hochauflösendem QR-Code-Download als PNG oder SVG.",
+      "highlights": [
+        "Wunsch-Slugs & Ablaufdatum",
+        "Live-Klick-Zähler & Ziel-Check",
+        "QR-Code als PNG & SVG"
+      ],
+      "screenshot": "./assets/screenshots/url-worldbereiser.webp",
+      "screenshotTheme": "dark",
+      "url": "https://url.worldbereiser.de/",
+      "hostLabel": "url.worldbereiser.de",
+      "repoUrl": "https://github.com/Felix24688/url-shortener"
+    },
+    {
       "id": "exif-eraser-wb",
       "name": "EXIF Eraser WB",
       "subtitle": "Datenschutz für Fotos",

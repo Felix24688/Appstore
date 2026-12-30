@@ -7,6 +7,7 @@
 ### Web-Apps (PWA)
 - **HabitFlow** – Fitness-Habit-Tracker PWA ([habit.worldbereiser.de](https://habit.worldbereiser.de/))
 - **WOrLdBEReiser Datumsrechner** – Datumsrechner für Zeitspannen & Tage addieren ([datum.worldbereiser.de](https://datum.worldbereiser.de/))
+- **WOrLdBEReiser URL Shortener** – Kurzlinks mit Wunsch-Slug, Ablaufdatum, Klick-Zähler & QR-Code als PNG/SVG ([url.worldbereiser.de](https://url.worldbereiser.de/))
 
 ### Android-Apps (APK)
 - **EXIF Eraser WB** – Entfernt KI-Flags und sensible Foto-Metadaten mit Vorschau und Batch-Verarbeitung
