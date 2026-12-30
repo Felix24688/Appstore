@@ -1,0 +1,106 @@
+{
+  "updatedAt": "2026-12-30",
+  "apps": [
+    {
+      "id": "habitflow",
+      "name": "HabitFlow",
+      "subtitle": "Fitness-Habit-Tracker",
+      "type": "pwa",
+      "platformLabel": "Web-App · PWA",
+      "category": "Fitness & Alltag",
+      "description": "Minimalistischer Fitness-Habit-Tracker für iPhone und Browser mit täglichem Abhaken, flexiblen Trainings-Intervallen, Streaks, 12 Badges, Monatsübersicht und lokalem Backup – vollständig offline nutzbar.",
+      "highlights": [
+        "Offline & lokal gespeichert",
+        "Flexible Intervalle & Streaks",
+        "Konfetti & 12 Badges"
+      ],
+      "screenshot": "./assets/screenshots/habit-worldbereiser.webp",
+      "screenshotTheme": "light",
+      "url": "https://habit.worldbereiser.de/",
+      "hostLabel": "habit.worldbereiser.de",
+      "repoUrl": "https://github.com/Felix24688/habit-tracker"
+    },
+    {
+      "id": "datumsrechner",
+      "name": "WOrLdBEReiser Datumsrechner",
+      "subtitle": "Zeitspanne & Tage rechnen",
+      "type": "pwa",
+      "platformLabel": "Web-App · PWA",
+      "category": "Werkzeug",
+      "description": "Präziser Datumsrechner für reine Kalendertage ohne Uhrzeiten: Berechnet exakte Tage, Wochen und Monate zwischen zwei Daten oder addiert und subtrahiert Tage – immer inklusive Wochentag und Kalenderwoche.",
+      "highlights": [
+        "Tage, Wochen & Monate",
+        "Wochentag & KW",
+        "Schnellauswahl & Kopieren"
+      ],
+      "screenshot": "./assets/screenshots/datum-worldbereiser.webp",
+      "screenshotTheme": "dark",
+      "url": "https://datum.worldbereiser.de/",
+      "hostLabel": "datum.worldbereiser.de",
+      "repoUrl": "https://github.com/Felix24688/datumsrechner"
+    },
+    {
+      "id": "exif-eraser-wb",
+      "name": "EXIF Eraser WB",
+      "subtitle": "Datenschutz für Fotos",
+      "type": "apk",
+      "platformLabel": "Android · APK",
+      "category": "Datenschutz & Foto",
+      "description": "Entfernt KI-Flags und sensible Foto-Metadaten wie GPS-Standort, Kamera- und Aufnahmedaten gezielt vor dem Teilen – übersichtlich mit direkter Vorschau und Batch-Verarbeitung für mehrere Bilder.",
+      "highlights": [
+        "EXIF & KI-Flags entfernen",
+        "Vorschau vor dem Speichern",
+        "Batch-Verarbeitung"
+      ],
+      "screenshot": "./assets/screenshots/exif-eraser-wb.webp",
+      "screenshotTheme": "dark",
+      "apkUrl": "./downloads/exif-eraser-wb.apk",
+      "apkFilename": "exif-eraser-wb.apk",
+      "apkAvailable": false,
+      "version": null,
+      "size": null
+    },
+    {
+      "id": "mensch-aergere-dich-nicht",
+      "name": "Mensch ärgere dich nicht",
+      "subtitle": "Lokales Ludo-Brettspiel",
+      "type": "apk",
+      "platformLabel": "Android · APK",
+      "category": "Spiel",
+      "description": "Klassisches lokales Ludo-Brettspiel für bis zu 4 Spieler auf einem Android-Gerät – perfekt für unterwegs und Reisen, mit frei konfigurierbaren Spielern, Auto-Modus und klarer Dark-Mode-Oberfläche.",
+      "highlights": [
+        "Bis zu 4 Spieler lokal",
+        "Auto-Modus & KI-Optionen",
+        "Offline spielbar"
+      ],
+      "screenshot": "./assets/screenshots/mensch-aergere-dich-nicht.webp",
+      "screenshotTheme": "dark",
+      "apkUrl": "./downloads/mensch-aergere-dich-nicht.apk",
+      "apkFilename": "mensch-aergere-dich-nicht.apk",
+      "apkAvailable": false,
+      "version": null,
+      "size": null
+    },
+    {
+      "id": "cash-international",
+      "name": "Cash International",
+      "subtitle": "WOrLdBEReiser Währung",
+      "type": "apk",
+      "platformLabel": "Android · APK",
+      "category": "Reise & Finanzen",
+      "description": "Moderner Währungsumrechner für Weltreisen mit Live-Wechselkursen, Kursverlauf-Charts, Schnellwahl-Währungen, integriertem Rechner und Offline-Unterstützung für unterwegs.",
+      "highlights": [
+        "Live-Wechselkurse & Charts",
+        "Offline-Modus für Reisen",
+        "Integrierter Rechner"
+      ],
+      "screenshot": "./assets/screenshots/cash-international.webp",
+      "screenshotTheme": "dark",
+      "apkUrl": "./downloads/cash-international.apk",
+      "apkFilename": "cash-international.apk",
+      "apkAvailable": false,
+      "version": null,
+      "size": null
+    }
+  ]
+}

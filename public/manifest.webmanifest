@@ -1,0 +1,24 @@
+{
+  "name": "WOrLdBEReiser Appstore",
+  "short_name": "WB Appstore",
+  "description": "Alle selbst gebauten Web-Apps (PWA) und Android-Apps (APK) von WOrLdBEReiser an einem Ort.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "de",
+  "background_color": "#0b0d11",
+  "theme_color": "#0b0d11",
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

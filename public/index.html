@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WOrLdBEReiser Appstore – Web-Apps (PWA) &amp; Android-Apps (APK)</title>
+  <meta
+    name="description"
+    content="Alle selbst gebauten Web-Apps (PWA) und Android-Apps (APK) von WOrLdBEReiser an einem Ort – direkt im Browser starten oder als APK herunterladen."
+  />
+  <meta name="theme-color" content="#0b0d11" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="WB Appstore" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="WOrLdBEReiser Appstore" />
+  <meta
+    property="og:description"
+    content="Übersicht aller selbst entwickelten WOrLdBEReiser Web-Apps (PWA) und Android-APK-Apps."
+  />
+  <meta property="og:url" content="https://apps.worldbereiser.de/" />
+
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar" id="top">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="WOrLdBEReiser Appstore Startseite">
+        <img
+          class="brand-logo"
+          src="./assets/icons/logo-mark.png"
+          alt="WOrLdBEReiser Logo"
+          width="42"
+          height="32"
+        />
+        <span class="brand-text">
+          <span class="brand-eyebrow">WOrLdBEReiser</span>
+          <span class="brand-title">Appstore</span>
+        </span>
+      </a>
+
+      <nav class="topbar-nav" aria-label="Externe Links">
+        <a
+          class="nav-link"
+          href="https://worldbereiser.de/"
+          target="_blank"
+          rel="noopener noreferrer"
+          id="nav-worldbereiser"
+        >
+          worldbereiser.de
+          <svg class="icon-xs" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a
+          class="nav-link nav-link-subtle"
+          href="https://github.com/Felix24688/Appstore"
+          target="_blank"
+          rel="noopener noreferrer"
+          id="nav-github"
+        >
+          GitHub
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>WOrLdBEReiser Appstore</h1>
+          <p class="hero-lead">
+            Alle selbst gebauten Werkzeuge, Tracker und Reise-Apps an einem Ort – Web-Apps direkt im Browser öffnen oder als PWA installieren, Android-Apps als APK herunterladen.
+          </p>
+        </div>
+
+        <div class="controls-bar" role="region" aria-label="Apps filtern">
+          <div class="filter-group" role="tablist" aria-label="Plattform-Filter">
+            <button
+              type="button"
+              class="filter-btn is-active"
+              role="tab"
+              aria-selected="true"
+              data-filter="all"
+              id="filter-all"
+            >
+              Alle <span class="filter-count" id="count-all">5</span>
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              role="tab"
+              aria-selected="false"
+              data-filter="pwa"
+              id="filter-pwa"
+            >
+              Web-Apps (PWA) <span class="filter-count" id="count-pwa">2</span>
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              role="tab"
+              aria-selected="false"
+              data-filter="apk"
+              id="filter-apk"
+            >
+              Android (APK) <span class="filter-count" id="count-apk">3</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container catalog" id="catalog-root" aria-live="polite">
+      <!-- Wird dynamisch aus ./apps.json gerendert -->
+      <noscript>
+        <p class="noscript-note">
+          Bitte aktiviere JavaScript, um den WOrLdBEReiser Appstore anzuzeigen.
+        </p>
+      </noscript>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img
+          src="./assets/icons/logo-mark.png"
+          alt=""
+          width="30"
+          height="23"
+          aria-hidden="true"
+        />
+        <span>WOrLdBEReiser Appstore · Eigene Web- &amp; Android-Apps</span>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="footer-link-btn" id="open-pwa-guide-footer">
+          PWA installieren
+        </button>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <button type="button" class="footer-link-btn" id="open-apk-guide-footer">
+          APK-Hinweis
+        </button>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://worldbereiser.de/" target="_blank" rel="noopener noreferrer">
+          worldbereiser.de
+        </a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://github.com/Felix24688/Appstore" target="_blank" rel="noopener noreferrer">
+          Quellcode
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal für Screenshots -->
+  <div class="modal-backdrop" id="lightbox-modal" hidden aria-hidden="true">
+    <div
+      class="modal-dialog modal-lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-title"
+    >
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker" id="lightbox-platform"></span>
+          <h2 class="modal-title" id="lightbox-title"></h2>
+        </div>
+        <button
+          type="button"
+          class="modal-close"
+          data-close-modal
+          aria-label="Vorschau schließen"
+          id="lightbox-close"
+        >
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-media">
+        <img id="lightbox-image" src="" alt="" />
+      </div>
+      <div class="lightbox-footer">
+        <p class="lightbox-desc" id="lightbox-desc"></p>
+        <div class="lightbox-actions" id="lightbox-actions"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Info-Modal für PWA- / APK-Installation -->
+  <div class="modal-backdrop" id="guide-modal" hidden aria-hidden="true">
+    <div
+      class="modal-dialog modal-guide"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="guide-title"
+    >
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker" id="guide-kicker">Kurzanleitung</span>
+          <h2 class="modal-title" id="guide-title"></h2>
+        </div>
+        <button
+          type="button"
+          class="modal-close"
+          data-close-modal
+          aria-label="Dialog schließen"
+          id="guide-close"
+        >
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="guide-body" id="guide-body"></div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
