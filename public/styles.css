@@ -1,28 +1,29 @@
 :root {
-  --bg-canvas: #0b0d11;
-  --bg-surface: #12161e;
-  --bg-surface-hover: #161b25;
-  --bg-elevated: #1a202c;
-  --bg-media: #0f1218;
+  --bg-canvas: #06080c;
+  --bg-surface: #1b2230;
+  --bg-surface-hover: #212a3b;
+  --bg-elevated: #242e40;
+  --bg-media: #111620;
 
-  --border-subtle: rgba(255, 255, 255, 0.08);
-  --border-strong: rgba(255, 255, 255, 0.16);
+  --border-subtle: rgba(255, 255, 255, 0.14);
+  --border-card: rgba(234, 224, 208, 0.22);
+  --border-strong: rgba(234, 224, 208, 0.42);
 
-  --text-primary: #f4f5f7;
-  --text-secondary: #a1abbc;
-  --text-muted: #6f7a8d;
+  --text-primary: #f7f8fa;
+  --text-secondary: #bcc6d6;
+  --text-muted: #8d99ad;
 
   --brand-sand: #eae0d0;
-  --brand-sand-soft: rgba(234, 224, 208, 0.12);
+  --brand-sand-soft: rgba(234, 224, 208, 0.14);
 
   --pwa-accent: #38bdf8;
   --pwa-accent-hover: #56c8fa;
-  --pwa-bg: rgba(56, 189, 248, 0.12);
+  --pwa-bg: rgba(56, 189, 248, 0.16);
   --pwa-text: #7dd3fc;
 
   --apk-accent: #34d399;
   --apk-accent-hover: #4adeaa;
-  --apk-bg: rgba(52, 211, 153, 0.12);
+  --apk-bg: rgba(52, 211, 153, 0.16);
   --apk-text: #6ee7b7;
 
   --radius-sm: 8px;
@@ -30,8 +31,8 @@
   --radius-lg: 18px;
   --radius-pill: 999px;
 
-  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.05);
-  --shadow-card-hover: 0 18px 42px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.09);
+  --shadow-card: 0 14px 36px rgba(0, 0, 0, 0.62), 0 2px 6px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  --shadow-card-hover: 0 22px 48px rgba(0, 0, 0, 0.72), 0 4px 12px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.18);
 
   --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -58,8 +59,8 @@ body {
   flex-direction: column;
   background-color: var(--bg-canvas);
   background-image: radial-gradient(
-    ellipse 70% 420px at 50% -120px,
-    rgba(234, 224, 208, 0.075),
+    ellipse 70% 400px at 50% -130px,
+    rgba(234, 224, 208, 0.055),
     transparent 70%
   );
   color: var(--text-primary);
@@ -97,7 +98,7 @@ button {
   position: sticky;
   top: 0;
   z-index: 30;
-  background: rgba(11, 13, 17, 0.82);
+  background: rgba(6, 8, 12, 0.86);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border-subtle);
@@ -353,7 +354,7 @@ button {
 /* Balanced Grids: 2-col for PWAs, 3-col for Android APKs */
 .app-grid {
   display: grid;
-  gap: 22px;
+  gap: 26px;
 }
 
 .app-grid--pwa {
@@ -369,7 +370,7 @@ button {
   display: flex;
   flex-direction: column;
   background: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
+  border: 1px solid var(--border-card);
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: var(--shadow-card);
@@ -532,8 +533,8 @@ button {
 .card-highlights li {
   padding: 4px 9px;
   border-radius: 6px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(6, 8, 12, 0.34);
+  border: 1px solid rgba(255, 255, 255, 0.11);
   font-size: 12px;
   color: var(--text-secondary);
 }
@@ -592,14 +593,14 @@ button {
 
 .btn-pending {
   flex: 1;
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(6, 8, 12, 0.36);
   border-color: var(--border-subtle);
   color: var(--text-secondary);
   cursor: not-allowed;
 }
 
 .btn-ghost {
-  background: transparent;
+  background: rgba(6, 8, 12, 0.22);
   border-color: var(--border-subtle);
   color: var(--text-secondary);
   padding-inline: 12px;
@@ -608,7 +609,7 @@ button {
 .btn-ghost:hover {
   border-color: var(--border-strong);
   color: var(--text-primary);
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(255, 255, 255, 0.08);
 }
 
 .host-caption {
@@ -624,7 +625,7 @@ button {
 .footer {
   border-top: 1px solid var(--border-subtle);
   padding-block: 24px;
-  background: rgba(11, 13, 17, 0.6);
+  background: rgba(6, 8, 12, 0.85);
 }
 
 .footer-inner {
