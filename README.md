@@ -8,6 +8,7 @@
 - **HabitFlow** – Fitness-Habit-Tracker PWA ([habit.worldbereiser.de](https://habit.worldbereiser.de/) · [Code](https://github.com/Felix24688/habit-tracker))
 - **WOrLdBEReiser Datumsrechner** – Datumsrechner für Zeitspannen & Tage addieren ([datum.worldbereiser.de](https://datum.worldbereiser.de/) · [Code](https://github.com/Felix24688/datumsrechner))
 - **WOrLdBEReiser URL Shortener** – Kurzlinks & QR-Codes ([url.worldbereiser.de](https://url.worldbereiser.de/) · [Code](https://github.com/Felix24688/url-shortener))
+- **WOrLdBEReiser Uhr** – Digitale Weltuhr, Zeitzonenvergleich, Timer, Stoppuhr & Intervall-Timer ([uhr.worldbereiser.de](https://uhr.worldbereiser.de/) · [Code](https://github.com/Felix24688/uhr))
 
 ### Android-Apps (APK – automatische GitHub-Releases)
 - **EXIF Eraser WB** – Entfernt KI-Flags und sensible Foto-Metadaten mit Vorschau & Batch-Verarbeitung ([APK-Download](https://github.com/Felix24688/EXIF-Eraser/releases/latest/download/exif-eraser-wb.apk) · [Code](https://github.com/Felix24688/EXIF-Eraser))

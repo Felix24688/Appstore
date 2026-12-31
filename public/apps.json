@@ -59,6 +59,25 @@
       "repoUrl": "https://github.com/Felix24688/url-shortener"
     },
     {
+      "id": "uhr",
+      "name": "WOrLdBEReiser Uhr",
+      "subtitle": "Weltuhr, Timer & Stoppuhr",
+      "type": "pwa",
+      "platformLabel": "Web-App · PWA",
+      "category": "Werkzeug",
+      "description": "Große digitale Uhr mit Sekunden und automatischer oder frei wählbarer Zeitzone, Weltuhr-Vergleich mit Zeitreise-Schieberegler, Countdown-Timer, Stoppuhr mit benennbaren Runden und Intervall-/Pomodoro-Timer – komplett offlinefähig.",
+      "highlights": [
+        "Weltuhr & Zeitzonenvergleich",
+        "Timer & Intervall-Modus",
+        "Stoppuhr mit benennbaren Runden"
+      ],
+      "screenshot": "./assets/screenshots/uhr-worldbereiser.webp",
+      "screenshotTheme": "dark",
+      "url": "https://uhr.worldbereiser.de/",
+      "hostLabel": "uhr.worldbereiser.de",
+      "repoUrl": "https://github.com/Felix24688/uhr"
+    },
+    {
       "id": "exif-eraser-wb",
       "name": "EXIF Eraser WB",
       "subtitle": "Datenschutz für Fotos",
