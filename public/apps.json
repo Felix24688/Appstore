@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "apps": [
     {
       "id": "habitflow",
@@ -73,11 +73,13 @@
       ],
       "screenshot": "./assets/screenshots/exif-eraser-wb.webp",
       "screenshotTheme": "dark",
-      "apkUrl": "./downloads/exif-eraser-wb.apk",
+      "apkUrl": "https://github.com/Felix24688/EXIF-Eraser/releases/latest/download/exif-eraser-wb.apk",
       "apkFilename": "exif-eraser-wb.apk",
-      "apkAvailable": false,
-      "version": null,
-      "size": null
+      "apkAvailable": true,
+      "version": "v1.0",
+      "size": "15,0 MB",
+      "repoUrl": "https://github.com/Felix24688/EXIF-Eraser",
+      "releaseRepo": "Felix24688/EXIF-Eraser"
     },
     {
       "id": "mensch-aergere-dich-nicht",
@@ -86,19 +88,21 @@
       "type": "apk",
       "platformLabel": "Android · APK",
       "category": "Spiel",
-      "description": "Klassisches lokales Ludo-Brettspiel für bis zu 4 Spieler auf einem Android-Gerät – perfekt für unterwegs und Reisen, mit frei konfigurierbaren Spielern, Auto-Modus und klarer Dark-Mode-Oberfläche.",
+      "description": "Klassisches lokales Ludo-Brettspiel für bis zu 4 Spieler auf einem Android-Gerät – perfekt für unterwegs und Reisen, mit Auto-Modus, animiertem Würfel und Spielstatistik.",
       "highlights": [
         "Bis zu 4 Spieler lokal",
-        "Auto-Modus & KI-Optionen",
+        "Auto-Modus & Spielstatistik",
         "Offline spielbar"
       ],
       "screenshot": "./assets/screenshots/mensch-aergere-dich-nicht.webp",
       "screenshotTheme": "dark",
-      "apkUrl": "./downloads/mensch-aergere-dich-nicht.apk",
+      "apkUrl": "https://github.com/Felix24688/Mensch-rgere-dich-nicht/releases/latest/download/mensch-aergere-dich-nicht.apk",
       "apkFilename": "mensch-aergere-dich-nicht.apk",
-      "apkAvailable": false,
-      "version": null,
-      "size": null
+      "apkAvailable": true,
+      "version": "v1.0",
+      "size": "13,7 MB",
+      "repoUrl": "https://github.com/Felix24688/Mensch-rgere-dich-nicht",
+      "releaseRepo": "Felix24688/Mensch-rgere-dich-nicht"
     },
     {
       "id": "cash-international",
@@ -107,19 +111,21 @@
       "type": "apk",
       "platformLabel": "Android · APK",
       "category": "Reise & Finanzen",
-      "description": "Moderner Währungsumrechner für Weltreisen mit Live-Wechselkursen, Kursverlauf-Charts, Schnellwahl-Währungen, integriertem Rechner und Offline-Unterstützung für unterwegs.",
+      "description": "WOrLdBEReiser Währung — Moderner Währungsumrechner für Reisen mit Live-Wechselkursen, Kursverlauf-Charts, Offline-Modus, Favoritenliste, Länderflaggen und 000-Taste.",
       "highlights": [
-        "Live-Wechselkurse & Charts",
-        "Offline-Modus für Reisen",
-        "Integrierter Rechner"
+        "Live-Kurse & Verlauf-Charts",
+        "Offline-Modus & Favoriten",
+        "Länderflaggen & 000-Taste"
       ],
       "screenshot": "./assets/screenshots/cash-international.webp",
       "screenshotTheme": "dark",
-      "apkUrl": "./downloads/cash-international.apk",
+      "apkUrl": "https://github.com/Felix24688/W-hrungsumrechner/releases/latest/download/cash-international.apk",
       "apkFilename": "cash-international.apk",
-      "apkAvailable": false,
-      "version": null,
-      "size": null
+      "apkAvailable": true,
+      "version": "v1.0",
+      "size": "14,7 MB",
+      "repoUrl": "https://github.com/Felix24688/W-hrungsumrechner",
+      "releaseRepo": "Felix24688/W-hrungsumrechner"
     }
   ]
 }

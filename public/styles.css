@@ -351,16 +351,13 @@ button {
   background: rgba(255, 255, 255, 0.04);
 }
 
-/* Balanced Grids: 2-col for PWAs, 3-col for Android APKs */
+/* Balanced Grids: 3-col on desktop for both 3 PWAs and 3 Android APKs */
 .app-grid {
   display: grid;
   gap: 26px;
 }
 
-.app-grid--pwa {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
+.app-grid--pwa,
 .app-grid--apk {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
@@ -612,6 +609,14 @@ button {
   background: rgba(255, 255, 255, 0.08);
 }
 
+.host-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
 .host-caption {
   display: inline-flex;
   align-items: center;
@@ -619,6 +624,90 @@ button {
   font-family: var(--font-mono);
   font-size: 11.5px;
   color: var(--text-muted);
+}
+
+.repo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--text-secondary);
+  transition: color 150ms ease;
+}
+
+.repo-link:hover {
+  color: var(--brand-sand);
+}
+
+.btn-sand {
+  background: var(--brand-sand);
+  color: #0b0d11;
+  padding-inline: 20px;
+  white-space: nowrap;
+}
+
+.btn-sand:hover {
+  background: #f5eee2;
+}
+
+/* Open Source / GitHub Profile Callout */
+.oss-section {
+  margin-top: 56px;
+}
+
+.oss-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  flex-wrap: wrap;
+  padding: 28px 30px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.oss-content {
+  flex: 1;
+  min-width: 260px;
+  max-width: 660px;
+}
+
+.oss-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--brand-sand);
+}
+
+.oss-title {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.2vw, 1.45rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.oss-desc {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.oss-actions {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
 }
 
 /* Footer */
@@ -879,6 +968,7 @@ button:focus-visible {
 
 /* Responsive Breakpoints */
 @media (max-width: 980px) {
+  .app-grid--pwa,
   .app-grid--apk {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }

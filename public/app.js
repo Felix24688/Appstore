@@ -70,8 +70,6 @@
     }
 
     if (app.apkAvailable && app.apkUrl) {
-      const meta = [app.version, app.size].filter(Boolean).join(" · ");
-      const label = meta ? `APK laden (${escapeHtml(meta)})` : "APK herunterladen";
       return `
         <a
           class="btn btn-apk"
@@ -80,7 +78,7 @@
           id="download-${escapeHtml(app.id)}"
         >
           ${ICONS.download}
-          ${label}
+          APK herunterladen
         </a>
         <button
           type="button"
@@ -126,9 +124,31 @@
       .map((item) => `<li>${escapeHtml(item)}</li>`)
       .join("");
 
-    const hostRow = isPwa && app.hostLabel
-      ? `<span class="host-caption">${escapeHtml(app.hostLabel)}</span>`
-      : `<span class="host-caption">${escapeHtml(app.apkFilename || "Android APK")}</span>`;
+    const captionText = isPwa && app.hostLabel
+      ? app.hostLabel
+      : [app.version, app.size, app.apkFilename || "Android APK"].filter(Boolean).join(" · ");
+
+    const repoLinkHtml = app.repoUrl
+      ? `
+        <a
+          class="repo-link"
+          href="${escapeHtml(app.repoUrl)}"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Quellcode von ${escapeHtml(app.name)} auf GitHub ansehen"
+        >
+          Code
+          ${ICONS.external}
+        </a>
+      `
+      : "";
+
+    const hostRow = `
+      <div class="host-row">
+        <span class="host-caption" data-caption-id="${escapeHtml(app.id)}">${escapeHtml(captionText)}</span>
+        ${repoLinkHtml}
+      </div>
+    `;
 
     return `
       <article
@@ -424,6 +444,51 @@
     }
   });
 
+  function formatMbDe(bytes) {
+    if (!Number.isFinite(bytes) || bytes <= 0) return null;
+    return `${(bytes / 1048576).toFixed(1).replace(".", ",")} MB`;
+  }
+
+  async function refreshLatestReleaseMeta() {
+    const apkApps = state.apps.filter((app) => app.type === "apk" && app.releaseRepo);
+    await Promise.all(
+      apkApps.map(async (app) => {
+        try {
+          const res = await fetch(
+            `https://api.github.com/repos/${app.releaseRepo}/releases/latest`,
+            { headers: { Accept: "application/vnd.github+json" } }
+          );
+          if (!res.ok) return;
+          const release = await res.json();
+          const asset = Array.isArray(release.assets)
+            ? release.assets.find((a) => a.name === app.apkFilename) ||
+              release.assets.find((a) => typeof a.name === "string" && a.name.endsWith(".apk"))
+            : null;
+          if (!asset) return;
+
+          const liveSize = formatMbDe(asset.size);
+          if (liveSize) app.size = liveSize;
+
+          const versionMatch = typeof release.name === "string"
+            ? release.name.match(/\b(v\d+(?:\.\d+)*)\b/i)
+            : null;
+          if (versionMatch) app.version = versionMatch[1];
+
+          const captionEl = catalogRoot.querySelector(
+            `[data-caption-id="${CSS.escape(app.id)}"]`
+          );
+          if (captionEl) {
+            captionEl.textContent = [app.version, app.size, app.apkFilename || "Android APK"]
+              .filter(Boolean)
+              .join(" · ");
+          }
+        } catch {
+          // Fallback auf statische Metadaten aus apps.json
+        }
+      })
+    );
+  }
+
   async function init() {
     try {
       const response = await fetch("./apps.json", { cache: "no-cache" });
@@ -431,6 +496,7 @@
       const payload = await response.json();
       state.apps = Array.isArray(payload.apps) ? payload.apps : [];
       renderCatalog();
+      refreshLatestReleaseMeta();
     } catch (error) {
       console.error("Fehler beim Laden der App-Liste:", error);
       catalogRoot.innerHTML = `

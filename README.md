@@ -5,27 +5,20 @@
 ## Enthaltene Apps
 
 ### Web-Apps (PWA)
-- **HabitFlow** – Fitness-Habit-Tracker PWA ([habit.worldbereiser.de](https://habit.worldbereiser.de/))
-- **WOrLdBEReiser Datumsrechner** – Datumsrechner für Zeitspannen & Tage addieren ([datum.worldbereiser.de](https://datum.worldbereiser.de/))
-- **WOrLdBEReiser URL Shortener** – Kurzlinks mit Wunsch-Slug, Ablaufdatum, Klick-Zähler & QR-Code als PNG/SVG ([url.worldbereiser.de](https://url.worldbereiser.de/))
+- **HabitFlow** – Fitness-Habit-Tracker PWA ([habit.worldbereiser.de](https://habit.worldbereiser.de/) · [Code](https://github.com/Felix24688/habit-tracker))
+- **WOrLdBEReiser Datumsrechner** – Datumsrechner für Zeitspannen & Tage addieren ([datum.worldbereiser.de](https://datum.worldbereiser.de/) · [Code](https://github.com/Felix24688/datumsrechner))
+- **WOrLdBEReiser URL Shortener** – Kurzlinks & QR-Codes ([url.worldbereiser.de](https://url.worldbereiser.de/) · [Code](https://github.com/Felix24688/url-shortener))
 
-### Android-Apps (APK)
-- **EXIF Eraser WB** – Entfernt KI-Flags und sensible Foto-Metadaten mit Vorschau und Batch-Verarbeitung
-- **Mensch ärgere dich nicht** – Klassisches lokales Ludo-Brettspiel für bis zu 4 Spieler auf einem Gerät
-- **Cash International** – WOrLdBEReiser Währungsumrechner mit Live-Wechselkursen, Charts & Offline-Modus
+### Android-Apps (APK – automatische GitHub-Releases)
+- **EXIF Eraser WB** – Entfernt KI-Flags und sensible Foto-Metadaten mit Vorschau & Batch-Verarbeitung ([APK-Download](https://github.com/Felix24688/EXIF-Eraser/releases/latest/download/exif-eraser-wb.apk) · [Code](https://github.com/Felix24688/EXIF-Eraser))
+- **Mensch ärgere dich nicht** – Klassisches lokales Ludo-Brettspiel für bis zu 4 Spieler ([APK-Download](https://github.com/Felix24688/Mensch-rgere-dich-nicht/releases/latest/download/mensch-aergere-dich-nicht.apk) · [Code](https://github.com/Felix24688/Mensch-rgere-dich-nicht))
+- **Cash International** – WOrLdBEReiser Währungsumrechner mit Live-Wechselkursen, Charts & Offline-Modus ([APK-Download](https://github.com/Felix24688/W-hrungsumrechner/releases/latest/download/cash-international.apk) · [Code](https://github.com/Felix24688/W-hrungsumrechner))
 
-## APK-Dateien & Screenshots hinzufügen / aktualisieren
+## Automatischer APK-Build-Flow (Google AI Studio → Appstore)
 
-1. Signierte `.apk`-Dateien in `public/downloads/` ablegen:
-   - `public/downloads/exif-eraser-wb.apk`
-   - `public/downloads/mensch-aergere-dich-nicht.apk`
-   - `public/downloads/cash-international.apk`
-2. Optional hochauflösende Screenshots in `public/assets/screenshots/` ersetzen (empfohlen: 16:10, `.webp`).
-3. In `public/apps.json` bei der jeweiligen App `"apkAvailable": true` sowie optional `"version"` und `"size"` eintragen.
-4. Neu deployen:
-   ```bash
-   npx -y firebase-tools@latest deploy --only hosting
-   ```
+1. In Google AI Studio Änderungen an einer der Android-Apps über **GitHub Sync** auf `main` pushen.
+2. Der hinterlegte Workflow `.github/workflows/build-apk.yml` im jeweiligen Android-Repo baut und signiert automatisch eine neue Release-APK (`assembleRelease`) und aktualisiert das `latest` GitHub Release.
+3. Da `public/apps.json` direkt auf `.../releases/latest/download/<app>.apk` zeigt, liefert **https://apps.worldbereiser.de** automatisch immer die neueste APK aus – ohne manuelles Re-Deploy des Appstores.
 
 ## Lokal testen
 
@@ -37,3 +30,4 @@ npx -y firebase-tools@latest emulators:start --only hosting
 - **Firebase-Projekt:** `apps-worldbereiser`
 - **Firebase Hosting URL:** https://apps-worldbereiser.web.app
 - **Custom Domain:** https://apps.worldbereiser.de (via Cloudflare DNS)
+- **GitHub-Profil:** https://github.com/Felix24688
