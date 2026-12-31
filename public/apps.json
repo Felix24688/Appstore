@@ -71,7 +71,7 @@
         "Vorschau vor dem Speichern",
         "Batch-Verarbeitung"
       ],
-      "screenshot": "./assets/screenshots/exif-eraser-wb.webp",
+      "screenshot": "./assets/screenshots/exif-eraser-wb.webp?v=2",
       "screenshotTheme": "dark",
       "apkUrl": "https://github.com/Felix24688/EXIF-Eraser/releases/latest/download/exif-eraser-wb.apk",
       "apkFilename": "exif-eraser-wb.apk",
@@ -94,7 +94,7 @@
         "Auto-Modus & Spielstatistik",
         "Offline spielbar"
       ],
-      "screenshot": "./assets/screenshots/mensch-aergere-dich-nicht.webp",
+      "screenshot": "./assets/screenshots/mensch-aergere-dich-nicht.webp?v=2",
       "screenshotTheme": "dark",
       "apkUrl": "https://github.com/Felix24688/Mensch-rgere-dich-nicht/releases/latest/download/mensch-aergere-dich-nicht.apk",
       "apkFilename": "mensch-aergere-dich-nicht.apk",
@@ -117,7 +117,7 @@
         "Offline-Modus & Favoriten",
         "Länderflaggen & 000-Taste"
       ],
-      "screenshot": "./assets/screenshots/cash-international.webp",
+      "screenshot": "./assets/screenshots/cash-international.webp?v=2",
       "screenshotTheme": "dark",
       "apkUrl": "https://github.com/Felix24688/W-hrungsumrechner/releases/latest/download/cash-international.apk",
       "apkFilename": "cash-international.apk",
