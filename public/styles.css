@@ -669,10 +669,35 @@ button {
   box-shadow: var(--shadow-card);
 }
 
-.oss-content {
+.oss-lead-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
   flex: 1;
   min-width: 260px;
-  max-width: 660px;
+}
+
+.oss-logo-badge {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  background: rgba(6, 8, 12, 0.55);
+  border: 1px solid var(--border-card);
+  color: var(--brand-sand);
+}
+
+.oss-logo-badge svg {
+  width: 32px;
+  height: 32px;
+}
+
+.oss-content {
+  flex: 1;
+  min-width: 220px;
+  max-width: 620px;
 }
 
 .oss-kicker {
