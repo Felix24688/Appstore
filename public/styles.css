@@ -640,6 +640,12 @@ button {
   color: var(--brand-sand);
 }
 
+.icon-md {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
 .btn-sand {
   background: var(--brand-sand);
   color: #0b0d11;
@@ -651,18 +657,23 @@ button {
   background: #f5eee2;
 }
 
+.btn-lg {
+  min-height: 50px;
+  padding-inline: 24px;
+  font-size: 15px;
+  border-radius: 12px;
+}
+
 /* Open Source / GitHub Profile Callout */
 .oss-section {
-  margin-top: 56px;
+  margin-top: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 .oss-card {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 28px;
-  flex-wrap: wrap;
-  padding: 28px 30px;
+  padding: 36px 38px;
   background: var(--bg-surface);
   border: 1px solid var(--border-card);
   border-radius: var(--radius-lg);
@@ -672,32 +683,31 @@ button {
 .oss-lead-wrap {
   display: flex;
   align-items: flex-start;
-  gap: 20px;
-  flex: 1;
-  min-width: 260px;
+  gap: 28px;
+  flex-wrap: wrap;
 }
 
 .oss-logo-badge {
-  width: 56px;
-  height: 56px;
-  border-radius: 14px;
+  width: 72px;
+  height: 72px;
+  border-radius: 18px;
   display: grid;
   place-items: center;
   flex-shrink: 0;
-  background: rgba(6, 8, 12, 0.55);
+  background: rgba(6, 8, 12, 0.62);
   border: 1px solid var(--border-card);
   color: var(--brand-sand);
 }
 
 .oss-logo-badge svg {
-  width: 32px;
-  height: 32px;
+  width: 42px;
+  height: 42px;
 }
 
 .oss-content {
   flex: 1;
-  min-width: 220px;
-  max-width: 620px;
+  min-width: 250px;
+  max-width: 780px;
 }
 
 .oss-kicker {
@@ -706,33 +716,40 @@ button {
   gap: 8px;
   margin-bottom: 10px;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: 12.5px;
   font-weight: 500;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--brand-sand);
 }
 
 .oss-title {
-  margin: 0 0 8px;
+  margin: 0 0 14px;
   font-family: var(--font-display);
-  font-size: clamp(1.2rem, 2.2vw, 1.45rem);
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-size: clamp(1.4rem, 2.8vw, 1.85rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
   color: var(--text-primary);
 }
 
 .oss-desc {
-  margin: 0;
-  font-size: 14.5px;
-  line-height: 1.65;
+  margin: 0 0 12px;
+  font-size: 15.5px;
+  line-height: 1.7;
   color: var(--text-secondary);
 }
 
+.oss-desc:last-of-type {
+  margin-bottom: 0;
+}
+
 .oss-actions {
+  margin-top: 24px;
   display: flex;
   align-items: center;
-  flex-shrink: 0;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
 /* Footer */
