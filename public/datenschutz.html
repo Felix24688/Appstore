@@ -69,7 +69,7 @@
         <section class="legal-section">
           <h2>2. Grundsatz: Datensparsamkeit &amp; kein Tracking</h2>
           <div class="legal-notice-box">
-            <strong>Kurzüberblick:</strong> Die WOrLdBEReiser Web-Apps verwenden <strong>keine Tracking- oder Analyse-Tools</strong>, <strong>keine Werbe-Netzwerke</strong>, <strong>keine Marketing-Cookies</strong> und laden <strong>keine externen Google Fonts</strong>. Sämtliche Schriftarten und Anwendungsskripte werden direkt über den eigenen Server ausgeliefert.
+            <strong>Kurzüberblick:</strong> Die WOrLdBEReiser Web-Apps verwenden <strong>keine Tracking- oder Analyse-Tools</strong>, <strong>keine Werbe-Netzwerke</strong>, <strong>keine Marketing-Cookies</strong> und laden <strong>keine externen Google Fonts</strong>. Sämtliche Schriftarten werden direkt über den eigenen Server ausgeliefert. Ausschließlich beim öffentlichen URL-Shortener (<span class="legal-code">url.worldbereiser.de</span>) kommt zum Schutz vor automatisiertem Missbrauch und Spam <strong>Firebase App Check mit Google reCAPTCHA Enterprise</strong> zum Einsatz (Details unter Abschnitt 5).
           </div>
         </section>
 
@@ -101,6 +101,7 @@
 
         <section class="legal-section">
           <h2>5. Besonderheiten bei url.worldbereiser.de (URL Shortener)</h2>
+          <h3>Speicherung von Kurzlinks in Cloud Firestore</h3>
           <p>
             Beim Erstellen oder Aufrufen eines Kurzlinks unter <span class="legal-code">url.worldbereiser.de</span> werden die technischen Link-Daten in <strong>Google Cloud Firestore</strong> (Standort: <span class="legal-code">europe-west3</span>, Frankfurt am Main, Deutschland) gespeichert:
           </p>
@@ -111,6 +112,14 @@
           </ul>
           <p>
             Es werden keine Benutzerkonten angelegt und keine IP-Adressen oder personenbezogenen Besucherprofile in der Datenbank gespeichert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO (Bereitstellung der gewünschten Weiterleitungsfunktion). Bitte geben Sie keine vertraulichen oder personenbezogenen Daten in Ziel-URLs oder Wunsch-Slugs ein, da Kurzlinks bei Kenntnis des Slugs öffentlich abrufbar sind.
+          </p>
+
+          <h3>Bot- &amp; Missbrauchsschutz (Firebase App Check mit Google reCAPTCHA Enterprise)</h3>
+          <p>
+            Um <span class="legal-code">url.worldbereiser.de</span> vor automatisiertem Spam, Phishing-Missbrauch und Bot-Anfragen zu schützen, nutzen wir <strong>Firebase App Check</strong> in Verbindung mit <strong>Google reCAPTCHA Enterprise</strong> (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland / Google LLC, USA; DPF-zertifiziert).
+          </p>
+          <p>
+            Dabei prüft reCAPTCHA Enterprise im Hintergrund anhand technischer Merkmale (z. B. IP-Adresse, Browser- und Geräteinformationen sowie Interaktionsmuster), ob eine Anfrage von einem regulären Browser stammt, und stellt ein zeitlich begrenztes Sicherheits-Token für den Datenbankzugriff aus. Es werden keine Werbe- oder Marketingprofile erstellt. Rechtsgrundlage ist unser überwiegendes berechtigtes Interesse an der Sicherheit, Verfügbarkeit und Missbrauchsabwehr unseres Dienstes (Art. 6 Abs. 1 lit. f DSGVO; technisch erforderliche Schutzmaßnahme gemäß § 25 Abs. 2 Nr. 2 TDDDG). Die übrigen WOrLdBEReiser Web-Apps laden kein reCAPTCHA.
           </p>
         </section>
 
