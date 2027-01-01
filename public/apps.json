@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "apps": [
     {
       "id": "habitflow",
@@ -76,6 +76,25 @@
       "url": "https://uhr.worldbereiser.de/",
       "hostLabel": "uhr.worldbereiser.de",
       "repoUrl": "https://github.com/Felix24688/uhr"
+    },
+    {
+      "id": "ausgaben",
+      "name": "WOrLdBEReiser Ausgaben",
+      "subtitle": "Geteiltes Reise-Haushaltsbuch",
+      "type": "pwa",
+      "platformLabel": "Web-App · PWA",
+      "category": "Reise & Finanzen",
+      "description": "Gemeinsames Reise-Haushaltsbuch als Offline-PWA mit Google-Login, geteilten Reisen per Einladungscode, Live-Wechselkursen (vom Buchungstag eingefroren), Pre-Trip/Forecast-Trennung, wiederkehrenden Ausgaben, interaktiven Statistiken, CSV-Backup und Infografik-PDF.",
+      "highlights": [
+        "Geteilte Reisen & Offline-Sync",
+        "Budget, Forecast & 100+ Währungen",
+        "Infografik-PDF & CSV (Gemini)"
+      ],
+      "screenshot": "./assets/screenshots/ausgaben-worldbereiser.webp",
+      "screenshotTheme": "dark",
+      "url": "https://ausgaben.worldbereiser.de/",
+      "hostLabel": "ausgaben.worldbereiser.de",
+      "repoUrl": "https://github.com/Felix24688/ausgaben"
     },
     {
       "id": "exif-eraser-wb",

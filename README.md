@@ -9,6 +9,7 @@
 - **WOrLdBEReiser Datumsrechner** – Datumsrechner für Zeitspannen & Tage addieren ([datum.worldbereiser.de](https://datum.worldbereiser.de/) · [Code](https://github.com/Felix24688/datumsrechner))
 - **WOrLdBEReiser URL Shortener** – Kurzlinks & QR-Codes ([url.worldbereiser.de](https://url.worldbereiser.de/) · [Code](https://github.com/Felix24688/url-shortener))
 - **WOrLdBEReiser Uhr** – Digitale Weltuhr, Zeitzonenvergleich, Timer, Stoppuhr & Intervall-Timer ([uhr.worldbereiser.de](https://uhr.worldbereiser.de/) · [Code](https://github.com/Felix24688/uhr))
+- **WOrLdBEReiser Ausgaben** – Geteiltes Reise-Haushaltsbuch als Offline-PWA mit Budget, Forecast, Statistiken & Infografik-PDF ([ausgaben.worldbereiser.de](https://ausgaben.worldbereiser.de/) · [Code](https://github.com/Felix24688/ausgaben))
 
 ### Android-Apps (APK – automatische GitHub-Releases)
 - **EXIF Eraser WB** – Entfernt KI-Flags und sensible Foto-Metadaten mit Vorschau & Batch-Verarbeitung ([APK-Download](https://github.com/Felix24688/EXIF-Eraser/releases/latest/download/exif-eraser-wb.apk) · [Code](https://github.com/Felix24688/EXIF-Eraser))
