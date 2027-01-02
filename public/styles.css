@@ -1071,7 +1071,8 @@ button:focus-visible {
   }
 
   .oss-lead-wrap {
-    gap: 18px;
+    flex-direction: column;
+    gap: 16px;
   }
 
   .oss-logo-badge {
@@ -1087,6 +1088,7 @@ button:focus-visible {
 
   .oss-content {
     min-width: 0;
+    width: 100%;
   }
 
   .oss-actions {
@@ -1100,6 +1102,8 @@ button:focus-visible {
     width: 100%;
     max-width: 100%;
     padding: 12px 16px;
+    font-size: 14px;
+    overflow-wrap: anywhere;
   }
 
   /* Mobile-friendly modals & popups */
